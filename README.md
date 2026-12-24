@@ -68,7 +68,6 @@ The architecture separates local analytics and machine learning from serverless 
 - Delay cause distribution
 - Historical performance trends
 
-![Executive Overview](screenshots/01_executive_overview.png)
 
 ### 2. Airport Intelligence
 
@@ -76,7 +75,6 @@ The architecture separates local analytics and machine learning from serverless 
 - Traffic volume versus delay rates
 - Airport reliability benchmarking
 
-![Airport Intelligence](screenshots/02_airport_intelligence.png)
 
 ### 3. Route Intelligence
 
@@ -84,7 +82,6 @@ The architecture separates local analytics and machine learning from serverless 
 - High-risk route identification
 - Configurable minimum flight volume filters
 
-![Route Intelligence](screenshots/03_route_intelligence.png)
 
 ### 4. Flight Risk Predictor
 
@@ -93,7 +90,6 @@ The architecture separates local analytics and machine learning from serverless 
 - Configurable operational risk interpretation
 - Historical route performance comparison
 
-![Flight Risk Predictor](screenshots/04_flight_risk_predictor.png)
 
 ### 5. Operations Command Center
 
@@ -103,7 +99,6 @@ The architecture separates local analytics and machine learning from serverless 
 - Historical backtesting
 - CSV report exports
 
-![Operations Command Center](screenshots/05_operations_command_center.png)
 
 ## Machine Learning Methodology
 
@@ -302,7 +297,13 @@ Developed as an independent portfolio project demonstrating data engineering, bu
 
 
 <img width="1305" height="447" alt="Screenshot 2026-12-24 at 5 01 12 pm" src="https://github.com/user-attachments/assets/a8e8b41d-d078-4304-b7eb-35724b3c0c4c" />
+
+
 <img width="1710" height="939" alt="Screenshot 2026-12-24 at 5 00 07 pm" src="https://github.com/user-attachments/assets/ccee9ada-6e29-4ccf-a348-9cdfe5f326f7" />
+
+
 <img width="1710" height="947" alt="Screenshot 2026-12-24 at 4 59 47 pm" src="https://github.com/user-attachments/assets/13378ff5-12cc-498b-9f86-dca3c10e6226" />
+
+
 <img width="1710" height="950" alt="Screenshot 2026-12-24 at 4 58 37 pm" src="https://github.com/user-attachments/assets/3ebb3748-89a8-420b-9a2e-851638d90285" />
 
