@@ -162,9 +162,7 @@ The cloud dataset was validated against the local DuckDB dataset, confirming mat
 
 A sample monthly aggregation query scanned 5.16 MB of data and completed with an Athena engine execution time of 1.037 seconds.
 
-![AWS Athena](screenshots/06_aws_athena.png)
 
-![Boto3 Integration](screenshots/07_boto3_integration.png)
 
 ## Repository Structure
 
