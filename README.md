@@ -294,7 +294,8 @@ Raw datasets and generated analytical databases are excluded from version contro
 **Aamer Hussain**
 
 Master of Science in Information Systems  
-The University of Texas at Arlington
+The University of Texas at Arlington 
+
 https://www.linkedin.com/in/aamerh/
 
 Developed as an independent portfolio project demonstrating data engineering, business intelligence, machine learning, and cloud computing.
