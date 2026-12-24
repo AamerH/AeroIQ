@@ -299,3 +299,10 @@ The University of Texas at Arlington
 https://www.linkedin.com/in/aamerh/
 
 Developed as an independent portfolio project demonstrating data engineering, business intelligence, machine learning, and cloud computing.
+
+
+<img width="1305" height="447" alt="Screenshot 2026-12-24 at 5 01 12 pm" src="https://github.com/user-attachments/assets/a8e8b41d-d078-4304-b7eb-35724b3c0c4c" />
+<img width="1710" height="939" alt="Screenshot 2026-12-24 at 5 00 07 pm" src="https://github.com/user-attachments/assets/ccee9ada-6e29-4ccf-a348-9cdfe5f326f7" />
+<img width="1710" height="947" alt="Screenshot 2026-12-24 at 4 59 47 pm" src="https://github.com/user-attachments/assets/13378ff5-12cc-498b-9f86-dca3c10e6226" />
+<img width="1710" height="950" alt="Screenshot 2026-12-24 at 4 58 37 pm" src="https://github.com/user-attachments/assets/3ebb3748-89a8-420b-9a2e-851638d90285" />
+
