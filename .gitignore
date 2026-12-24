@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Large datasets
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Credentials and secrets
+.env
+.env.*
+.aws/
+credentials
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE
+.vscode/
